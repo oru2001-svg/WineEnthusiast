@@ -1,0 +1,36 @@
+[
+  {
+    "id": "8C401BA0-9F0E-4C74-9ED4-0797C4C764F0",
+    "name": "Brunello di Montalcino",
+    "producer": "Biondi-Santi",
+    "varietal": "Sangiovese",
+    "region": "Tuscany, Italy",
+    "vintage": 2015,
+    "quantity": 6,
+    "purchasePrice": 129.99,
+    "purchaseDate": "2021-11-20",
+    "drinkFrom": "2024-01-01",
+    "drinkBy": "2035-12-31",
+    "cellarLocation": "Rack A3",
+    "tags": ["Italian", "Aging"],
+    "personalNotes": "Classic Brunello with plenty of structure.",
+    "rating": 95
+  },
+  {
+    "id": "DA8BDAD8-0C02-4463-A9C0-1E6E0832DC32",
+    "name": "Napa Valley Cabernet",
+    "producer": "Caymus",
+    "varietal": "Cabernet Sauvignon",
+    "region": "Napa Valley, USA",
+    "vintage": 2019,
+    "quantity": 3,
+    "purchasePrice": 79.99,
+    "purchaseDate": "2023-02-14",
+    "drinkFrom": "2023-05-01",
+    "drinkBy": "2029-12-31",
+    "cellarLocation": "Rack B1",
+    "tags": ["California", "Ready to Drink"],
+    "personalNotes": "Rich and plush, great with grilled steak.",
+    "rating": 92
+  }
+]
